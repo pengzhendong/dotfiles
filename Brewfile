@@ -27,6 +27,7 @@ cask "visual-studio-code"
 # Desktop apps
 cask "google-chrome"
 cask "obsidian"
+cask "super-productivity"
 cask "thaw"
 cask "warp"
 
