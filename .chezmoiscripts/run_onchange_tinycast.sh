@@ -5,7 +5,8 @@ set -eu
 
 [ "$(uname -s)" = Darwin ] || exit 0
 
-domain=com.tinycast.app
+# Tinycast 0.19 renamed the bundle id; the old com.tinycast.app domain is unused.
+domain=com.abueammar.tinycast
 
 defaults write "$domain" "hotkey.togglePalette" -string \
   '{"combo":{"_0":{"carbonModifiers":2048,"carbonKeyCode":49}}}'
