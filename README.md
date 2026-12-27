@@ -61,6 +61,11 @@ Edit [Brewfile](Brewfile) when you want to change the shared package list.
 - **Claude Code** — manages shared settings and the Claude HUD configuration.
   Set up the Claude HUD plugin and Bun separately if you use the status line.
   Review local settings such as cc-switch's `env` block before applying.
+- **Codex** — sets `features.respect_system_proxy = true` in
+  `~/.codex/config.toml` so the Responses WebSocket transport uses the macOS
+  system proxy instead of retrying a direct connection. Only that key is
+  patched; trusted projects, MCP servers and plugins stay local to each Mac.
+  Fully quit and reopen ChatGPT/Codex after the script runs.
 
 [.chezmoiexternal.toml](.chezmoiexternal.toml) fetches Oh My Zsh, Powerlevel10k,
 Zinit, Oh My Tmux, LazyVim's starter, the iTerm2 color scheme collection, and
