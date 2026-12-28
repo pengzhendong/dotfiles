@@ -21,7 +21,6 @@ cask "font-maple-mono-nf-cn"
 
 # AI and developer apps
 cask "codex"
-cask "deepseek-harness"
 cask "visual-studio-code"
 
 # Desktop apps
