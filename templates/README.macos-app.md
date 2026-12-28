@@ -73,6 +73,9 @@ cd REPO
 
 Expected result: {{what the user should see.}}
 
+> [!NOTE]
+> Remove this callout if it does not apply. Use it for a setup caveat, permission detail, or behavior that first-time users commonly miss.
+
 ## Usage
 
 ### {{Main workflow}}

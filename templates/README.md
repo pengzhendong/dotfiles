@@ -34,6 +34,8 @@
 > [!IMPORTANT]
 > Remove this callout if it does not apply. Use it for early-stage warnings, security or backup requirements, or other limits the reader must know before trying the project.
 
+<!-- GitHub alerts: NOTE, TIP, IMPORTANT, WARNING, CAUTION. Use sparingly near the step they qualify. -->
+
 ## Why {{Project Name}}?
 
 | Capability | Details |
@@ -77,6 +79,9 @@
 ```
 
 Expected result: {{what the user should see or receive.}}
+
+> [!NOTE]
+> Remove this callout if it does not apply. Use it for a setup caveat or behavior that first-time users commonly miss.
 
 ## Usage
 

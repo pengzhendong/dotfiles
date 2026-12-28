@@ -28,25 +28,31 @@ Rules:
    missing asset. Verify every badge describes a real, verified property such
    as version, license, language/runtime, platform, or a central protocol. A
    badge is not a substitute for documenting a feature.
-3. Only document behavior that is implemented in this repository. Do not turn
+3. Use GitHub alerts sparingly and only for real caveats: `> [!IMPORTANT]` near
+   the introduction for early-release, security, or backup warnings; `> [!NOTE]`
+   next to the relevant step for behavior users commonly miss; `> [!WARNING]`
+   for destructive or unrecoverable actions; optionally `> [!TIP]` or
+   `> [!CAUTION]`. Do not turn ordinary feature bullets into alerts, and remove
+   any alert from the template that has no real content.
+4. Only document behavior that is implemented in this repository. Do not turn
    planned features, TODOs, or pull requests into current capabilities.
-4. Every command, package name, entry point, version requirement, and path must
+5. Every command, package name, entry point, version requirement, and path must
    come from the repository. Run safe verification commands such as --help,
    --version, and the test command when available.
-5. Never invent benchmarks, test results, download counts, stars, badges, or
+6. Never invent benchmarks, test results, download counts, stars, badges, or
    screenshots. Use HTML comments for an optional badge or image until a real
    asset exists.
-6. Keep the primary README focused on the first successful run. Move long API
+7. Keep the primary README focused on the first successful run. Move long API
    references, algorithms, and benchmark tables into docs/ and link to them.
-7. Keep the primary README under roughly 200 lines. Prefer concrete examples
+8. Keep the primary README under roughly 200 lines. Prefer concrete examples
    with expected output over marketing language.
-8. State platform requirements, permission prompts, security boundaries, and
+9. State platform requirements, permission prompts, security boundaries, and
    known limitations explicitly.
-9. Use English as the primary README. If a Chinese version is useful, create
+10. Use English as the primary README. If a Chinese version is useful, create
    README.zh-CN.md with matching commands and sections, and link the two files.
    The Chinese version should use the same centered hero as the English one.
-10. Do not add a Roadmap unless it exists as a tracked plan in the repository.
-11. If a fact cannot be verified, omit the claim or leave a clearly marked
+11. Do not add a Roadmap unless it exists as a tracked plan in the repository.
+12. If a fact cannot be verified, omit the claim or leave a clearly marked
     placeholder for the owner to fill in.
 
 Before finishing:
