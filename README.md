@@ -19,10 +19,9 @@ login agent can be registered and Rime can be deployed. Karabiner-Elements,
 Squirrel and ZeroTier install system components and may ask for an administrator
 password. OrbStack may ask to finish setup on first launch.
 
-To use the launcher configuration, install Tinycast separately with
-`brew install --cask tinycast` and install Easy Dictionary from Tinycast's
-extension store. The repository supplies the launcher's preferences and the
-extension's settings.
+Tinycast is installed by the Brewfile. Install Easy Dictionary from Tinycast's
+extension store to use the launcher's dictionary alias; the repository supplies
+the launcher's preferences and the extension's settings.
 
 ## Update an existing Mac
 
@@ -55,8 +54,9 @@ Edit [Brewfile](Brewfile) when you want to change the shared package list.
   servers are managed separately.
 - **Tinycast** — sets the launcher shortcut to `⌥ Space`, the interface to
   Simplified Chinese, the quick action language to Chinese, and the Easy
-  Dictionary alias to `yd`. Relaunch Tinycast after changing its preferences.
-  The [Easy Dictionary template](.chezmoitemplates/easydict-preferences.json)
+  Dictionary alias to `yd`. It also registers a LaunchAgent so Tinycast starts
+  at login. Relaunch Tinycast after changing its preferences. The
+  [Easy Dictionary template](.chezmoitemplates/easydict-preferences.json)
   updates shared preferences while preserving local extension data.
 - **Claude Code** — manages shared settings and the Claude HUD configuration.
   Set up the Claude HUD plugin and Bun separately if you use the status line.
