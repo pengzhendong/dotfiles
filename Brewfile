@@ -20,7 +20,7 @@ cask "font-jetbrains-mono-nerd-font"
 cask "font-maple-mono-nf-cn"
 
 # AI and developer apps
-cask "codex"
+cask "chatgpt"
 cask "visual-studio-code"
 
 # Desktop apps
