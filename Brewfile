@@ -1,3 +1,5 @@
+tap "stablyai/orca"
+
 # CLI tools
 brew "aria2"
 brew "autojump"
@@ -21,6 +23,7 @@ cask "font-maple-mono-nf-cn"
 
 # AI and developer apps
 cask "chatgpt"
+cask "stablyai/orca/orca"
 cask "visual-studio-code"
 
 # Desktop apps
