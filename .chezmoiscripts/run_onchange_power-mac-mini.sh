@@ -16,7 +16,7 @@ if [ "${model#Macmini}" = "$model" ] &&
   exit 0
 fi
 
-want='autorestart=1 disksleep=15 displaysleep=15 sleep=0 womp=1 '
+want='autorestart=1 disksleep=0 displaysleep=15 sleep=0 womp=1 '
 current=$(/usr/bin/pmset -g | awk '/^ (sleep|displaysleep|disksleep|autorestart|womp) /{print $1"="$2}' | sort | tr '\n' ' ')
 if [ "$current" != "$want" ]; then
   command='/usr/bin/pmset -a sleep 0 displaysleep 15 disksleep 0 autorestart 1 womp 1'
