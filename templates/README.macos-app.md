@@ -1,16 +1,31 @@
 <div align="center">
+  <!-- Optional: remove this line if the app has no icon. Use an existing asset. -->
+  <img src="docs/icon.png" width="112" height="112" alt="{{App Name}} icon">
 
-# {{App Name}}
+  <h1>{{App Name}}</h1>
+  <p><strong>{{One sentence describing the main workflow and the value it provides.}}</strong></p>
+  <p>{{Platform and form factor, for example: macOS menu bar app · CLI · MCP}}</p>
 
-**{{One sentence describing the main workflow and the value it provides.}}**
+  <p>
+    <a href="README.zh-CN.md">简体中文</a>
+    ·
+    <a href="https://github.com/USER/REPO/releases">Releases</a>
+    ·
+    <a href="#why-{{app-name}}">Why {{App Name}}</a>
+    ·
+    <a href="#install">Install</a>
+    ·
+    <a href="#quick-start">Quick start</a>
+    ·
+    <a href="#development">Development</a>
+  </p>
 
-{{Platform and form factor, for example: macOS menu bar app · CLI · MCP}}
-
-[English](README.md) · [简体中文](README.zh-CN.md) · [Releases](https://github.com/USER/REPO/releases)
-
-<!-- Optional: include only real badges. -->
-<!-- [![CI](https://github.com/USER/REPO/actions/workflows/ci.yml/badge.svg)](https://github.com/USER/REPO/actions/workflows/ci.yml) -->
-<!-- [![Release](https://img.shields.io/github/v/release/USER/REPO)](https://github.com/USER/REPO/releases) -->
+  <p>
+    <!-- Keep only badges for real, verified properties. Do not invent versions or metrics. -->
+    <img alt="Version {{version}}" src="https://img.shields.io/badge/version-{{version}}-2da44e">
+    <img alt="{{Platform}}" src="https://img.shields.io/badge/{{platform}}-{{value}}-000000?logo=apple">
+    <img alt="{{Language}} {{version}}" src="https://img.shields.io/badge/{{language}}-{{version}}-{{hex}}?logo={{logo_slug}}&logoColor=white">
+  </p>
 
 </div>
 

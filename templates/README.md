@@ -1,56 +1,82 @@
-# {{Project Name}}
+<div align="center">
+  <!-- Optional: remove this line if the project has no logo. Use an existing asset. -->
+  <img src="docs/logo.svg" width="112" height="112" alt="{{Project Name}} icon">
 
-{{One sentence: what it does, who it is for, and which platforms it supports.}}
+  <h1>{{Project Name}}</h1>
+  <p><strong>{{One sentence: what it does, who it is for, and the main outcome.}}</strong></p>
+  <p>{{Short attribute}} · {{Short attribute}} · {{Short attribute}}</p>
 
-<!-- Optional: replace with the matching language README. -->
-<!-- English | [简体中文](README.zh-CN.md) -->
+  <p>
+    <a href="README.zh-CN.md">简体中文</a>
+    ·
+    <a href="#why-{{project-name}}">Why {{Project Name}}</a>
+    ·
+    <a href="#highlights">Highlights</a>
+    ·
+    <a href="#quick-start">Quick start</a>
+    ·
+    <a href="#architecture">Architecture</a>
+    ·
+    <a href="#development">Development</a>
+  </p>
 
-<!-- Optional: a screenshot or short GIF showing the main use case. -->
-<!-- ![Demo](docs/demo.gif) -->
+  <p>
+    <!-- Keep only badges for real, verified properties. Do not invent versions or metrics. -->
+    <img alt="Version {{version}}" src="https://img.shields.io/badge/version-{{version}}-2da44e">
+    <img alt="{{Runtime or protocol}}" src="https://img.shields.io/badge/{{label}}-{{value}}-{{hex}}">
+    <img alt="{{Language}} {{version}}" src="https://img.shields.io/badge/{{language}}-{{version}}-{{hex}}?logo={{logo_slug}}&logoColor=white">
+    <img alt="{{License}}" src="https://img.shields.io/badge/license-{{license}}-{{hex}}">
+  </p>
+</div>
 
-<!-- Optional badges: include only ones backed by real checks or metadata. -->
-<!-- [![CI](https://github.com/USER/REPO/actions/workflows/ci.yml/badge.svg)](https://github.com/USER/REPO/actions/workflows/ci.yml) -->
-<!-- [![Release](https://img.shields.io/github/v/release/USER/REPO)](https://github.com/USER/REPO/releases) -->
-<!-- [![License](https://img.shields.io/github/license/USER/REPO)](LICENSE) -->
+<Two short paragraphs: what the project is, what it stores or processes, and the main way people use it.>
+
+> [!IMPORTANT]
+> Remove this callout if it does not apply. Use it for early-stage warnings, security or backup requirements, or other limits the reader must know before trying the project.
 
 ## Why {{Project Name}}?
 
-<!-- Explain the problem, the main difference from alternatives, and who benefits. -->
+| Capability | Details |
+| --- | --- |
+| **{{Capability}}** | {{What the project does and why it matters}} |
+| **{{Capability}}** | {{A concrete difference from alternatives}} |
+| **{{Capability}}** | {{A user-visible operational benefit}} |
 
-- {{Problem or use case}}
-- {{What this project does differently}}
+## Highlights
 
-## Features
+- {{Implemented capability with a concrete detail}}
+- {{Implemented capability with a concrete detail}}
+- {{Implemented capability with a concrete detail}}
 
-- **{{Feature}}** — {{concrete, user-visible capability}}
-- **{{Feature}}** — {{concrete, user-visible capability}}
-- **{{Feature}}** — {{concrete, user-visible capability}}
+## Architecture
 
-## Requirements
-
-- {{OS and minimum version}}
-- {{Language or runtime version}}
-- {{Optional model, service, or hardware requirement}}
+| Component | Responsibility |
+| --- | --- |
+| **{{Component}}** | {{What it owns or coordinates}} |
+| **{{Storage or service}}** | {{What data it holds and its boundary}} |
+| **{{Interface or client}}** | {{How users or other programs reach it}} |
 
 ## Quick start
 
-### Install
+### 1. Install and prepare
 
 ```bash
-{{smallest working install command}}
+{{prerequisites or install command}}
 ```
 
-### Run
+### 2. Configure
+
+```bash
+{{configuration or secret setup}}
+```
+
+### 3. Run and verify
 
 ```bash
 {{smallest working command}}
 ```
 
-Expected output:
-
-```text
-{{actual output or result}}
-```
+Expected result: {{what the user should see or receive.}}
 
 ## Usage
 
@@ -62,14 +88,10 @@ Expected output:
 | --- | --- | --- |
 | `{{option}}` | `{{default}}` | {{what it controls}} |
 
-## How it works
+## Security model
 
-{{Short architecture or algorithm overview. Move detailed explanations to docs/ and link them here.}}
-
-## Limitations
-
-- {{Known limitation, unsupported platform, or performance caveat}}
-- {{Security, privacy, or permission boundary, if relevant}}
+- {{Trust boundary, permission requirement, or data-handling rule}}
+- {{Known limitation, early-release warning, or recovery requirement}}
 
 ## Development
 

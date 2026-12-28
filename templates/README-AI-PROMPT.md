@@ -2,7 +2,9 @@
 
 Use this prompt after copying [README.md](README.md) or
 [README.macos-app.md](README.macos-app.md) into a project. Replace
-`<template>` with the file you copied.
+`<template>` with the file you copied. The templates use a showcase-style
+centered hero (icon, project name, tagline, navigation, and shields.io badges),
+similar to pengzhendong/r2dav.
 
 ```text
 Write or update README.md for this repository using <template> as the structure.
@@ -19,24 +21,32 @@ Inspect the repository before writing:
 Rules:
 1. Keep every section from the template that applies. Remove optional sections
    that do not apply rather than leaving empty headings.
-2. Only document behavior that is implemented in this repository. Do not turn
+2. Keep the centered HTML hero from the template: optional icon, `<h1>`, bold
+   one-sentence pitch, a short attribute line separated by `·`, anchor links to
+   real sections, and shields.io badges. Use an existing logo or icon file; if
+   the repository has none, remove the image line rather than linking to a
+   missing asset. Verify every badge describes a real, verified property such
+   as version, license, language/runtime, platform, or a central protocol. A
+   badge is not a substitute for documenting a feature.
+3. Only document behavior that is implemented in this repository. Do not turn
    planned features, TODOs, or pull requests into current capabilities.
-3. Every command, package name, entry point, version requirement, and path must
+4. Every command, package name, entry point, version requirement, and path must
    come from the repository. Run safe verification commands such as --help,
    --version, and the test command when available.
-4. Never invent benchmarks, test results, download counts, stars, badges, or
+5. Never invent benchmarks, test results, download counts, stars, badges, or
    screenshots. Use HTML comments for an optional badge or image until a real
    asset exists.
-5. Keep the primary README focused on the first successful run. Move long API
+6. Keep the primary README focused on the first successful run. Move long API
    references, algorithms, and benchmark tables into docs/ and link to them.
-6. Keep the primary README under roughly 200 lines. Prefer concrete examples
+7. Keep the primary README under roughly 200 lines. Prefer concrete examples
    with expected output over marketing language.
-7. State platform requirements, permission prompts, security boundaries, and
+8. State platform requirements, permission prompts, security boundaries, and
    known limitations explicitly.
-8. Use English as the primary README. If a Chinese version is useful, create
+9. Use English as the primary README. If a Chinese version is useful, create
    README.zh-CN.md with matching commands and sections, and link the two files.
-9. Do not add a Roadmap unless it exists as a tracked plan in the repository.
-10. If a fact cannot be verified, omit the claim or leave a clearly marked
+   The Chinese version should use the same centered hero as the English one.
+10. Do not add a Roadmap unless it exists as a tracked plan in the repository.
+11. If a fact cannot be verified, omit the claim or leave a clearly marked
     placeholder for the owner to fill in.
 
 Before finishing:
