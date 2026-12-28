@@ -29,6 +29,7 @@ cask "google-chrome"
 cask "obsidian"
 cask "super-productivity"
 cask "thaw"
+cask "tinycast"
 cask "warp"
 
 # Media apps
