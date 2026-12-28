@@ -113,13 +113,17 @@ zinit ice depth=1; zinit light romkatv/powerlevel10k
 # Load a few important annexes, without Turbo
 # (this is currently required for annexes)
 zinit for \
-  OMZ::plugins/autojump/autojump.plugin.zsh \
-  OMZ::plugins/git/git.plugin.zsh \
-  OMZ::plugins/vi-mode/vi-mode.plugin.zsh \
   zdharma-continuum/zinit-annex-as-monitor \
   zdharma-continuum/zinit-annex-bin-gem-node \
   zdharma-continuum/zinit-annex-patch-dl \
   zdharma-continuum/zinit-annex-rust
+
+# Load Oh My Zsh plugins from the local checkout. Zinit's OMZ:: file snippets
+# were fetched as empty files, which silently disabled vi-mode.
+for _omz_plugin in autojump git vi-mode; do
+  source "$HOME/.oh-my-zsh/plugins/$_omz_plugin/$_omz_plugin.plugin.zsh"
+done
+unset _omz_plugin
 
 zinit light-mode $([ -n "$wait" ] && echo "wait") lucid for \
   zdharma-continuum/history-search-multi-word \
@@ -138,4 +142,3 @@ bindkey "^[[Z" menu-complete
 
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
-
