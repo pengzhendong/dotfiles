@@ -36,6 +36,7 @@ cask "iina"
 cask "obs"
 
 # System utilities
+cask "clash-verge-rev"
 cask "hammerspoon"
 cask "iterm2"
 cask "itsycal"
