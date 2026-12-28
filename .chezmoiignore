@@ -10,6 +10,7 @@
 LICENSE
 README.md
 Brewfile
+templates
 
 # ~/.claude — NOT managed anymore (dot_claude removed from this repo).
 .claude
@@ -49,4 +50,3 @@ Library
 .lrzsz
 .unison
 {{ end }}
-

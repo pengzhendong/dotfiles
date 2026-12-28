@@ -127,6 +127,7 @@ Edit [Brewfile](Brewfile) to change the shared package list.
 | `dot_dsh/` | DeepSeek Harness static profile configuration |
 | `.chezmoiscripts/` | Apply-time macOS defaults, login agents, and app setup |
 | `.chezmoitemplates/` | Templates for the iTerm2 profile and Warp settings |
+| [templates/](templates/) | Reusable README templates and the AI prompt for new projects |
 | `.chezmoiexternal.toml`, `.chezmoiignore` | External repositories and ignore rules |
 | [private_Library/Rime/](private_Library/Rime/) | Rime overrides |
 | `private_dot_ssh/private_config` | SSH client configuration |
