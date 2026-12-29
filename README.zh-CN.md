@@ -43,7 +43,7 @@
 - 可复用的 README 模板和 AI 提示词位于 [templates/](templates/)。
 
 > [!NOTE]
-> 密钥、订阅、Clash 端口 `7890` 和 macOS 权限弹窗无法完全自动化。
+> 密钥、订阅和 macOS 权限弹窗无法完全自动化。
 > 请查看[手动完成设置](#手动完成设置)中的清单。
 
 ## 全新 macOS 安装
@@ -112,9 +112,9 @@ chezmoi apply
 
 有些设置属于密钥、机器特定标识或系统权限弹窗，因此有意不放进 chezmoi：
 
-- **Clash Verge** — 导入订阅，并把混合端口设为 `7890`。这里的 `~/.ssh/config`
-  通过 `127.0.0.1:7890` 代理 GitHub SSH，而 Clash Verge 默认端口是 `7897`。开启
-  系统代理或 TUN。订阅和节点选择保留在每台 Mac 本地。
+- **Clash Verge** — 导入订阅。这里的 `~/.ssh/config` 通过 `127.0.0.1:7897`
+  代理 GitHub SSH，与 Clash Verge 的默认混合端口一致。开启系统代理或 TUN。
+  订阅和节点选择保留在每台 Mac 本地。
 - **Rime / Squirrel** — 首次 apply 后注销并重新登录，让输入法完成注册。
   `run_onchange_rime_input.sh` 会把 Squirrel 添加为输入源并选中它；如果没有出现，
   请在系统设置 → 键盘 → 输入源中手动添加。

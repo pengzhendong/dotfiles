@@ -45,9 +45,9 @@ applies the shell, terminal, editor, application, and macOS preferences.
 - Reusable README templates and an AI prompt live in [templates/](templates/).
 
 > [!NOTE]
-> Secrets, subscriptions, the Clash port `7890`, and macOS permission prompts
-> cannot be fully automated. See [Finish setup by hand](#finish-setup-by-hand)
-> for the manual checklist.
+> Secrets, subscriptions, and macOS permission prompts cannot be fully
+> automated. See [Finish setup by hand](#finish-setup-by-hand) for the manual
+> checklist.
 
 ## A Fresh macOS Setup
 
@@ -121,10 +121,10 @@ other login items.
 Some settings are secrets, machine-specific identifiers, or system permission
 prompts, so they intentionally stay outside chezmoi:
 
-- **Clash Verge** — import the subscription and set the mixed port to `7890`.
-  The `~/.ssh/config` here proxies GitHub SSH through `127.0.0.1:7890`, while
-  Clash Verge defaults to `7897`. Enable the system proxy or TUN. Subscriptions
-  and node choices stay local to each Mac.
+- **Clash Verge** — import the subscription. The `~/.ssh/config` here proxies
+  GitHub SSH through `127.0.0.1:7897`, matching Clash Verge's default mixed
+  port. Enable the system proxy or TUN. Subscriptions and node choices stay
+  local to each Mac.
 - **Rime / Squirrel** — log out and back in after the first apply so the input
   method registers. `run_onchange_rime_input.sh` adds Squirrel as an input
   source and selects it; if it does not appear, add it in System Settings →
