@@ -137,7 +137,8 @@ Edit [Brewfile](Brewfile) to change the shared package list.
 - **macOS** — scripts set Dock position and recents, trackpad three-finger drag,
   the built-in keyboard's Caps Lock/Control swap, menu bar preferences, and Mac
   mini power settings. They also configure Itsycal and Thaw preferences and
-  register LaunchAgents so Hammerspoon, Tinycast, and Itsycal start at login.
+  register LaunchAgents so Hammerspoon, Tinycast, Itsycal, and Thaw start at
+  login.
 - **iTerm2** — installs the `Dotfiles` profile with its fonts, light/dark colors,
   and vertical-bar cursor, selects it for new sessions, and disables selecting
   and shading a command when clicked. iTerm2 reads these preferences on launch.
