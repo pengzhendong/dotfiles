@@ -191,6 +191,9 @@ brew bundle install --file "$(chezmoi source-path)/Brewfile"
   安装 Android 命令行工具、platform-tools、Temurin、apktool、jadx 和 scrcpy。SDK
   组件和 AVD 保留在每台 Mac 本地；`frida-tools` 通过
   `uv tool install frida-tools` 单独安装。
+- **NeatDownloadManager** — 通过 `run_after_install-neatdownloadmanager.sh` 从官方
+  已公证的 DMG 安装，并校验固定的 SHA-256（Homebrew 主仓库没有官方 cask）。
+  浏览器扩展和下载设置保留在每台 Mac 本地。
 
 [.chezmoiexternal.toml](.chezmoiexternal.toml) 会拉取 Oh My Zsh、Powerlevel10k、
 Zinit、Oh My Tmux、LazyVim starter、iTerm2 配色集合和 rime-ice。Rime 覆盖配置位于

@@ -214,6 +214,10 @@ Edit [Brewfile](Brewfile) to change the shared package list.
   The Brewfile installs the Android command-line tools, platform-tools, Temurin,
   apktool, jadx, and scrcpy. SDK components and AVDs stay local to each Mac;
   install `frida-tools` separately with `uv tool install frida-tools`.
+- **NeatDownloadManager** — installed from the notarized official DMG by
+  `run_after_install-neatdownloadmanager.sh`, with a pinned SHA-256 because
+  there is no official Homebrew cask. Its browser extension and download
+  settings stay local to each Mac.
 
 [.chezmoiexternal.toml](.chezmoiexternal.toml) fetches Oh My Zsh, Powerlevel10k,
 Zinit, Oh My Tmux, LazyVim's starter, the iTerm2 color scheme collection, and
