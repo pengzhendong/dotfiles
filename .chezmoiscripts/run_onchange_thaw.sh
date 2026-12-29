@@ -26,6 +26,7 @@ defaults write com.stonerl.Thaw SimpleMode -bool false
 defaults write com.stonerl.Thaw UseDoubleClickToShowAlwaysHiddenSection -bool true
 defaults write com.stonerl.Thaw UseOptionClickToShowAlwaysHiddenSection -bool true
 defaults write com.stonerl.Thaw EnableNativeAppHiding -bool false
+defaults write com.stonerl.Thaw AppleLanguages -array zh-Hans
 
 if [ "$was_running" = 1 ]; then
   open -a Thaw
