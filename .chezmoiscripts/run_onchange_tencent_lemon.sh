@@ -6,6 +6,7 @@ set -eu
 [ -d "/Applications/Tencent Lemon.app" ] || exit 0
 
 defaults write com.tencent.Lemon user_defaults_language_key -string zh-Hans
+defaults write com.tencent.Lemon dock_on_off_state -bool false
 
 # Launch Tencent Lemon at login through a LaunchAgent.
 label=local.tencentlemon.autostart
