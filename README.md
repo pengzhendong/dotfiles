@@ -157,11 +157,13 @@ Edit [Brewfile](Brewfile) to change the shared package list.
 - **DeepSeek Harness** — manages the static desktop profile configuration under
   `dot_dsh/`. Credentials and session data stay local and are ignored by
   chezmoi.
-- **ChatGPT / Codex** — sets `features.respect_system_proxy = true` in
-  `~/.codex/config.toml` so the Responses WebSocket transport uses the macOS
-  system proxy instead of retrying a direct connection. Only that key is
-  patched; trusted projects, MCP servers, and plugins stay local to each Mac.
-  Fully quit and reopen ChatGPT after the script runs.
+- **ChatGPT / Codex** — manages `~/.codex/keybindings.json` (removes the
+  Option+Space shortcut for the `openAvatarOverlay` pet overlay) and sets
+  `features.respect_system_proxy = true` in `~/.codex/config.toml` so the
+  Responses WebSocket transport uses the macOS system proxy instead of retrying
+  a direct connection. Only that key is patched; trusted projects, MCP servers,
+  and plugins stay local to each Mac. Fully quit and reopen ChatGPT after the
+  script runs.
 - **Android** — `dot_zshenv` exports `ANDROID_HOME`, adds the SDK emulator and
   platform-tools to `PATH`, and wraps `sdkmanager` with the Homebrew SDK root.
   The Brewfile installs the Android command-line tools, platform-tools, Temurin,
