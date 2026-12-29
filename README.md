@@ -1,8 +1,47 @@
-# dotfiles
+<div align="center">
 
-My personal macOS setup, managed with [chezmoi](https://www.chezmoi.io/).
+  <h1>dotfiles</h1>
+  <p><strong>My personal macOS setup, managed with chezmoi.</strong></p>
+  <p>macOS · chezmoi · Homebrew</p>
+
+  <p>
+    <a href="#a-fresh-macos-setup">Fresh macOS Setup</a>
+    ·
+    <a href="#update-an-existing-mac">Update</a>
+    ·
+    <a href="#repository-layout">Repository layout</a>
+    ·
+    <a href="#managed-configuration">Managed configuration</a>
+    ·
+    <a href="templates/">README templates</a>
+  </p>
+
+  <p>
+    <img alt="macOS Apple Silicon" src="https://img.shields.io/badge/macOS-Apple%20Silicon-000000?logo=apple&logoColor=white">
+    <img alt="Managed with chezmoi" src="https://img.shields.io/badge/managed%20with-chezmoi-1f6feb">
+    <img alt="Homebrew Brewfile" src="https://img.shields.io/badge/Homebrew-Brewfile-FBB040?logo=homebrew&logoColor=white">
+  </p>
+</div>
+
+My personal macOS setup is managed with [chezmoi](https://www.chezmoi.io/):
 Homebrew installs the software listed in [Brewfile](Brewfile), and chezmoi
 applies the shell, terminal, editor, application, and macOS preferences.
+
+## Highlights
+
+- One SSH repository bootstraps Homebrew packages, shell, terminal, editor, app
+  preferences, and macOS defaults.
+- [Brewfile](Brewfile) is the package source of truth, including Android
+  reverse-engineering tools and daily-driver applications.
+- LaunchAgents keep Hammerspoon, Tinycast, Itsycal, Thaw, and Tencent Lemon
+  starting at login; Rime input registration and Squirrel deployment are
+  scripted.
+- Reusable README templates and an AI prompt live in [templates/](templates/).
+
+> [!NOTE]
+> Secrets, subscriptions, the Clash port `7890`, and macOS permission prompts
+> cannot be fully automated. See [Finish setup by hand](#finish-setup-by-hand)
+> for the manual checklist.
 
 ## A Fresh macOS Setup
 
