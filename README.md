@@ -1,5 +1,7 @@
 <div align="center">
 
+  <img src="docs/logo.svg" width="112" height="112" alt="dotfiles icon">
+
   <h1>dotfiles</h1>
   <p><strong>My personal macOS setup, managed with chezmoi.</strong></p>
   <p>macOS · chezmoi · Homebrew</p>

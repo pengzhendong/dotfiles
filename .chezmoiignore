@@ -11,6 +11,7 @@ LICENSE
 README.md
 Brewfile
 templates
+docs
 
 # ~/.claude — NOT managed anymore (dot_claude removed from this repo).
 .claude
