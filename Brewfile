@@ -45,5 +45,6 @@ cask "itsycal"
 cask "karabiner-elements" # Pkg; may prompt for sudo.
 cask "orbstack"
 cask "squirrel-app" # Pkg; installs input method under /Library.
+cask "tencent-lemon"
 cask "the-unarchiver"
 cask "zerotier-one" # Pkg; installs system network service.
