@@ -64,3 +64,11 @@
   directory = /usr/local/Homebrew/Library/Taps/homebrew/homebrew-cask
   directory = /usr/local/Homebrew/Library/Taps/homebrew/homebrew-core
   directory = /usr/local/Homebrew/Library/Taps/homebrew/homebrew-services
+
+[credential "https://github.com"]
+  helper =
+  helper = !gh auth git-credential
+
+[credential "https://gist.github.com"]
+  helper =
+  helper = !gh auth git-credential
