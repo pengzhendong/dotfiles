@@ -30,6 +30,7 @@ if caffeine then
         else caffeine:setTitle("🌑") end
     end
     caffeine:setClickCallback(function () setCaffeineDisplay(hs.caffeinate.toggle("displayIdle")) end)
+    hs.caffeinate.set("displayIdle", true) -- 加载配置时默认开启，防止空闲锁屏
     setCaffeineDisplay(hs.caffeinate.get("displayIdle"))
 end
 
