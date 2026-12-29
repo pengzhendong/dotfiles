@@ -16,6 +16,14 @@ brew "unison"
 brew "uv"
 brew "wget"
 
+# Android development
+brew "apktool"
+brew "jadx"
+brew "scrcpy"
+cask "android-commandlinetools"
+cask "android-platform-tools"
+cask "temurin"
+
 # Fonts
 cask "font-jetbrains-mono-nerd-font"
 cask "font-maple-mono-nf-cn"

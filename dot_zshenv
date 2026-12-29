@@ -4,6 +4,12 @@
 [ -f ${HOME}/.linuxbrew/bin/brew ] && eval "$(${HOME}/.linuxbrew/bin/brew shellenv)"
 export PATH=$HOME/.cargo/bin:$HOME/.local/bin:$PATH
 
+# Android SDK command-line tools (Homebrew cask)
+export ANDROID_HOME="${ANDROID_HOME:-${HOMEBREW_PREFIX:-/opt/homebrew}/share/android-commandlinetools}"
+export PATH="$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools:$PATH"
+# Homebrew symlinks sdkmanager, so pass the SDK root explicitly.
+sdkmanager() { command sdkmanager --sdk_root="${ANDROID_HOME}" "$@"; }
+
 # Miniforge
 if [[ $(uname) == 'Linux' ]]; then
   conda_prefix=$HOME/miniforge3

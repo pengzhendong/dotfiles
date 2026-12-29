@@ -162,6 +162,11 @@ Edit [Brewfile](Brewfile) to change the shared package list.
   system proxy instead of retrying a direct connection. Only that key is
   patched; trusted projects, MCP servers, and plugins stay local to each Mac.
   Fully quit and reopen ChatGPT after the script runs.
+- **Android** — `dot_zshenv` exports `ANDROID_HOME`, adds the SDK emulator and
+  platform-tools to `PATH`, and wraps `sdkmanager` with the Homebrew SDK root.
+  The Brewfile installs the Android command-line tools, platform-tools, Temurin,
+  apktool, jadx, and scrcpy. SDK components and AVDs stay local to each Mac;
+  install `frida-tools` separately with `uv tool install frida-tools`.
 
 [.chezmoiexternal.toml](.chezmoiexternal.toml) fetches Oh My Zsh, Powerlevel10k,
 Zinit, Oh My Tmux, LazyVim's starter, the iTerm2 color scheme collection, and
