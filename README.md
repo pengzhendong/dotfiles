@@ -7,6 +7,10 @@
   <p>macOS · chezmoi · Homebrew</p>
 
   <p>
+    <a href="README.zh-CN.md">简体中文</a>
+  </p>
+
+  <p>
     <a href="#a-fresh-macos-setup">Fresh macOS Setup</a>
     ·
     <a href="#update-an-existing-mac">Update</a>
